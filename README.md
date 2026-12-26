@@ -75,6 +75,6 @@ python tools/verify_hf_dataset.py <export-dir> --expect-rows <N>
 
 Code in this repository is licensed under the Apache License 2.0 — see [`LICENSE`](LICENSE).
 
-Copyright 2026 KuaiziHQ
+Copyright 2026 Kuaizi Technology
 
 The desensitized dataset is published separately under its own terms: <https://huggingface.co/datasets/KuaiziHQ/ViCoBench>
