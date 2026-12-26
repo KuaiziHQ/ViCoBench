@@ -13,7 +13,8 @@
 | Dataset schema (single source of truth) + loader + selfcheck + HuggingFace verification script | The real case data `data/cases.jsonl` (customer prompts, reference material and generated video URLs; pending de-identification) |
 | Labelling / scoring core `src/core/` (12 source files): 31-dimension question assembly, vote codes, applicability gating, vote combination and tiers, rate-limit gate, judge client | Internal judge votes `data/reference/` |
 | Question bank `data/question_bank.json` (releases / questions / prompt versions) | The adapter layer (input source / vote sink / progress / CLI entry point) and end-to-end batch runs |
-| Synthetic sample `src/dataset/__tests__/fixtures/cases.sample.jsonl` | License (TBD) |
+| Synthetic sample `src/dataset/__tests__/fixtures/cases.sample.jsonl` | — |
+| License: Apache-2.0 — see `LICENSE` | |
 
 The core is entirely pure functions, or functions that only consume injected snapshots: **no database connection, no file reads, no ledger writes**; all data enters through files. The schema in this repository is the format used to export internal freeze sets; one export instance (275 cases / 1,977 generated units) is not published here (whether the 275-case cross-model set named in the paper abstract is that export has not been verified).
 
@@ -72,4 +73,8 @@ python tools/verify_hf_dataset.py <export-dir> --expect-rows <N>
 
 ## License
 
-TBD.
+Code in this repository is licensed under the Apache License 2.0 — see [`LICENSE`](LICENSE).
+
+Copyright 2026 KuaiziHQ
+
+The desensitized dataset is published separately under its own terms: <https://huggingface.co/datasets/KuaiziHQ/ViCoBench>
