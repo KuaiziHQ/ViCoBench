@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "redacted": [
+    "freeze_version",
+    "source",
+    "field_mapping.*.source_collection"
+  ],
+  "exported_at": "2026-12-25T02:43:37.222Z",
+  "counts": {
+    "cases": 275,
+    "materials": 896,
+    "generated_videos": 1977,
+    "units": 1977,
+    "units_with_duration": 1974,
+    "cases_without_materials": 4,
+    "materials_without_mime": 5
+  },
+  "question_bank": {
+    "releases": 5,
+    "questions": 35,
+    "prompt_versions": 35
+  },
+  "field_mapping": {
+    "releases": {
+      "exported_fields": [
+        "release_id",
+        "module",
+        "status",
+        "protocol",
+        "items"
+      ],
+      "dropped_fields": [
+        "_id",
+        "approval_evidence",
+        "approved_at",
+        "approved_by",
+        "created_at",
+        "created_by",
+        "derived_from",
+        "execution_config",
+        "input_visibility",
+        "note",
+        "repoint_reason",
+        "repointed_at",
+        "repointed_by"
+      ],
+      "items": "items 数组逐条原样保留（question_id + prompt_version）；没有 items 的题组导出 null",
+      "missing_fields": {
+        "cell-div-v1": [
+          "protocol"
+        ],
+        "rel-20261023-bc877eed-db9": [
+          "protocol"
+        ]
+      },
+      "referenced_releases": [
+        "core-v6",
+        "rel-20261023-bc877eed-db9"
+      ]
+    },
+    "questions": {
+      "exported_fields": [
+        "created_at",
+        "created_by",
+        "description",
+        "display_group",
+        "human_definition",
+        "module",
+        "publish_lower_bound",
+        "question_id",
+        "required_dims",
+        "restored_at",
+        "restored_by",
+        "retire_reason",
+        "status",
+        "superseded_question_id",
+        "title"
+      ],
+      "dropped_fields": [
+        "_id"
+      ],
+      "rule": "文档整体原样导出（仅去 _id）；human_definition 等嵌套结构原样保留"
+    },
+    "prompt_versions": {
+      "exported_fields": [
+        "question_id",
+        "prompt_version",
+        "machine_instruction"
+      ],
+      "dropped_fields": [
+        "_id",
+        "created_at",
+        "created_by",
+        "module"
+      ]
+    }
+  }
+}

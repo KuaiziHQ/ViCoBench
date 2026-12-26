@@ -1,0 +1,21 @@
+{
+  "name": "open-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "description": "生成视频打标 + 打分流水线的开源壳子（当前仅数据集 schema / 加载 / selfcheck）",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "selfcheck": "tsx tools/selfcheck.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  }
+}

@@ -1,0 +1,796 @@
+{
+  "releases": [
+    {
+      "release_id": "dim-v6-industry",
+      "module": "dim_applicability",
+      "status": "approved",
+      "protocol": "applicability-core-industry",
+      "items": [
+        {
+          "question_id": "dim_applicability_core_industry_v6",
+          "prompt_version": 1
+        }
+      ]
+    },
+    {
+      "release_id": "qes-v6",
+      "module": "video_score",
+      "status": "approved",
+      "protocol": "achievement-5",
+      "items": [
+        {
+          "question_id": "v6_key_action_event",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_hard_constraints",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_multi_shot_structure",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_camera_lens_composition",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_text_subtitle_brand",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_character_identity_consistency",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_styling_asset_consistency",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_reference_scope_integrity",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_subject_count_attribution",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_spatial_orientation",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_scene_environment",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_background_continuity",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_body_object_structure",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_physics_causality",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_temporal_stability",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_motion_quality",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_imaging_clarity",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_aesthetics_style",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_dialogue_voice",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_lip_sync_av_sync",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_music_sfx_mix",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_performance_expression",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_edit_instruction_accuracy",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_edit_temporal_consistency",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_edit_region_preservation",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_edit_visual_quality",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_edit_style_consistency",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_edit_material_lighting",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_edit_motion_fidelity",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_edit_multi_instruction",
+          "prompt_version": 1
+        },
+        {
+          "question_id": "v6_edit_camera_fidelity",
+          "prompt_version": 1
+        }
+      ]
+    },
+    {
+      "release_id": "cell-div-v1",
+      "module": "cell_label",
+      "status": "approved",
+      "protocol": null,
+      "items": [
+        {
+          "question_id": "cell_div_v1",
+          "prompt_version": 2
+        }
+      ]
+    },
+    {
+      "release_id": "core-v6",
+      "module": "dim_applicability",
+      "status": "approved",
+      "protocol": "applicability-core",
+      "items": [
+        {
+          "question_id": "dim_applicability_core_v6",
+          "prompt_version": 2
+        }
+      ]
+    },
+    {
+      "release_id": "rel-20261023-bc877eed-db9",
+      "module": "industry",
+      "status": "approved",
+      "protocol": null,
+      "items": [
+        {
+          "question_id": "q-8a925279-c51",
+          "prompt_version": 1,
+          "module": "industry"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "question_id": "dim_applicability_core_industry_v6",
+      "module": "dim_applicability",
+      "title": "行业类目与维度适用性、核心维度合并判定（V6）",
+      "description": "一次判定同时回答行业类目（36 选 1）与每个评测维度的适用性、核心性（dim-v6-industry 合并打标题组的判定指令）",
+      "status": "active",
+      "human_definition": {
+        "question_text": "先判定这条视频的行业类目（36 选 1）；再对每个评测维度判定是否适用，并对适用维度判定是否是核心要求维度"
+      },
+      "created_at": "2026-11-30T08:42:21.774Z",
+      "created_by": "manual-20261130"
+    },
+    {
+      "question_id": "v6_key_action_event",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "要求的动作、对象、方向、结果与必要过程是否发生"
+      },
+      "superseded_question_id": "key_action_event",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_hard_constraints",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "明确的必须/禁止、时长/比例/分辨率等硬参数是否满足"
+      },
+      "superseded_question_id": "hard_constraints",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_multi_shot_structure",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "镜头数、切点、顺序、单镜头一镜到底等结构指令是否执行"
+      },
+      "superseded_question_id": "multi_shot_structure",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_camera_lens_composition",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "机位、焦段、景别、运镜、主体占比、权力构图是否成立"
+      },
+      "superseded_question_id": "camera_lens_composition",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_text_subtitle_brand",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "画面是否出现不该有的文字、乱码、水印、错字"
+      },
+      "superseded_question_id": "text_subtitle_brand",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_character_identity_consistency",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "同一角色跨镜头是否换脸、加龄、性别/年龄漂移"
+      },
+      "superseded_question_id": "character_identity_consistency",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_styling_asset_consistency",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "服装、发型、配饰、道具是否与参考资产一致、是否串味"
+      },
+      "superseded_question_id": "styling_asset_consistency",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_reference_scope_integrity",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "每张素材是否只在其职责内生效，有无串图、版式串入"
+      },
+      "superseded_question_id": "reference_scope_integrity",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_subject_count_attribution",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "人数/物体数是否正确，有无复制、顶替、消失、台词错位"
+      },
+      "superseded_question_id": "subject_count_attribution",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_spatial_orientation",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "左右前后、朝向、距离、持握、越轴、正反打是否成立"
+      },
+      "superseded_question_id": "spatial_orientation",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_scene_environment",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "场景类型、昼夜、天气、关键陈设是否正确"
+      },
+      "superseded_question_id": "scene_environment",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_background_continuity",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "跨镜头背景元素、左右口径、光位是否连续"
+      },
+      "superseded_question_id": "background_continuity",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_body_object_structure",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "手指、肢体、道具几何是否穿模、畸变、错位"
+      },
+      "superseded_question_id": "body_object_structure",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_physics_causality",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "重力、接触、惯性、碰撞是否符合真实因果"
+      },
+      "superseded_question_id": "physics_causality",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_temporal_stability",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "闪烁、残影、重影、抖动、帧间跳变是否影响观看"
+      },
+      "superseded_question_id": "temporal_stability",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_motion_quality",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "动作起止、加速度、布料/毛发运动是否自然"
+      },
+      "superseded_question_id": "motion_quality",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_imaging_clarity",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "清晰度、噪点、压缩伪影是否影响识别"
+      },
+      "superseded_question_id": "imaging_clarity",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_aesthetics_style",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "指定画风、影调、光比、色彩层级是否成立"
+      },
+      "superseded_question_id": "aesthetics_style",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_dialogue_voice",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "对白存在性、内容、语言、角色归属、音色是否正确"
+      },
+      "superseded_question_id": "dialogue_voice",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_lip_sync_av_sync",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "画内说话人嘴型是否对得上，闭嘴等嘴部约定是否遵守"
+      },
+      "superseded_question_id": "lip_sync_av_sync",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_music_sfx_mix",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "要求的配乐/音效是否出现，禁项是否违反，对白是否被盖"
+      },
+      "superseded_question_id": "music_sfx_mix",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_performance_expression",
+      "module": "video_score",
+      "display_group": "2.1二十二维度",
+      "status": "active",
+      "human_definition": {
+        "question_text": "微表情、眼神调度、情绪层次是否成立，是否凝固呆滞"
+      },
+      "superseded_question_id": "performance_expression",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_edit_instruction_accuracy",
+      "module": "video_score",
+      "display_group": "编辑类指标",
+      "status": "active",
+      "human_definition": {
+        "question_text": "编辑指令是否被正确执行：关键元素是否被准确修改/替换/添加，编辑意图是否充分实现（达标=pass，未达标=fail）"
+      },
+      "superseded_question_id": "edit_instruction_accuracy",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_edit_temporal_consistency",
+      "module": "video_score",
+      "display_group": "编辑类指标",
+      "status": "active",
+      "human_definition": {
+        "question_text": "编辑效果在时间维度上是否连贯稳定，是否存在闪烁、跳变、编辑效果消失又出现等问题（无此问题=pass）"
+      },
+      "superseded_question_id": "edit_temporal_consistency",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_edit_region_preservation",
+      "module": "video_score",
+      "display_group": "编辑类指标",
+      "status": "active",
+      "human_definition": {
+        "question_text": "不应被编辑的区域（背景、其他物体、未指定修改的人物属性等）是否保持原样不变（保持=pass）"
+      },
+      "superseded_question_id": "edit_region_preservation",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_edit_visual_quality",
+      "module": "video_score",
+      "display_group": "编辑类指标",
+      "status": "active",
+      "human_definition": {
+        "question_text": "编辑后画面整体质量是否自然，有无伪影、模糊、色带、边缘毛刺等瑕疵（自然无瑕疵=pass）"
+      },
+      "superseded_question_id": "edit_visual_quality",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_edit_style_consistency",
+      "module": "video_score",
+      "display_group": "编辑类指标",
+      "status": "active",
+      "human_definition": {
+        "question_text": "全帧全时段的风格是否统一，笔触/色调/纹理是否前后一致（统一=pass）"
+      },
+      "superseded_question_id": "edit_style_consistency",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_edit_material_lighting",
+      "module": "video_score",
+      "display_group": "编辑类指标",
+      "status": "active",
+      "human_definition": {
+        "question_text": "材质变化后光影是否正确响应，反射/折射/阴影是否合理（合理=pass）"
+      },
+      "superseded_question_id": "edit_material_lighting",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_edit_motion_fidelity",
+      "module": "video_score",
+      "display_group": "编辑类指标",
+      "status": "active",
+      "human_definition": {
+        "question_text": "原视频中人物的动作、运动轨迹是否被准确保留（保留=pass）"
+      },
+      "superseded_question_id": "edit_motion_fidelity",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_edit_multi_instruction",
+      "module": "video_score",
+      "display_group": "编辑类指标",
+      "status": "active",
+      "human_definition": {
+        "question_text": "多项编辑指令之间是否冲突，各元素修改是否互相协调（协调=pass）"
+      },
+      "superseded_question_id": "edit_multi_instruction",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "v6_edit_camera_fidelity",
+      "module": "video_score",
+      "display_group": "编辑类指标",
+      "status": "active",
+      "human_definition": {
+        "question_text": "参照视频的镜头运动、切换节奏是否被准确复现（复现=pass）"
+      },
+      "superseded_question_id": "edit_camera_fidelity",
+      "created_at": "2026-11-27T07:31:51.395Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "cell_div_v1",
+      "created_at": "2026-11-27T04:06:00.142Z",
+      "created_by": "seed:cell-div-v1",
+      "display_group": "能力需求族档打标",
+      "human_definition": {
+        "q_no": "CD1",
+        "name": "能力需求族档划分",
+        "question_text": "该任务的 prompt 涉及 11 族 135 格能力需求中的哪些格？每个落中格的约束规格档（T1/T2/T3）是哪档？",
+        "applicability": "一切有非空 prompt 的生成任务；一族不落记 default_pool。",
+        "na_rule": "无 N/A——无落格即 default_pool，不落空票。",
+        "references_needed": "prompt 全文 + 参考素材类型计数（不看素材内容、不看视频）。",
+        "source": "merge_v2 细格表（11 族 135 格，datamining/analysis/merge_v2_cells.md）",
+        "answer_rule": "机器：单请求出全 11 族 hits（family/tier/cells/evidence），多模型互为多数；族档=落中格档 max（装配规则，不投票）。"
+      },
+      "module": "cell_label",
+      "publish_lower_bound": 0.9,
+      "required_dims": [],
+      "status": "active"
+    },
+    {
+      "question_id": "dim_applicability_core_v6",
+      "module": "dim_applicability",
+      "title": "维度适用性与核心维度判定（V6）",
+      "description": "对每个评测维度判定是否适用，并对适用维度判定是否核心要求维度（core-v6 打标题组的判定指令）",
+      "status": "active",
+      "human_definition": {
+        "question_text": "对每个评测维度判定是否适用，并对适用维度判定是否为核心要求维度"
+      },
+      "created_at": "2026-11-27T04:01:25.536Z",
+      "created_by": "manual-20261127"
+    },
+    {
+      "question_id": "q-8a925279-c51",
+      "module": "industry",
+      "display_group": "行业打标",
+      "status": "active",
+      "created_at": "2026-10-23T01:46:17.777Z",
+      "created_by": "pipeline",
+      "human_definition": {
+        "name": "行业打标（36 选 1）",
+        "question_text": "给定视频生成任务的 prompt 与生成出的视频，判断该视频所属的行业类目（36 选 1，含剧情类判别铁律）。",
+        "answer_rule": "36 选 1 单选"
+      },
+      "retire_reason": "实验残留：非 V6 候选题（2026-11-02 合并后清理）",
+      "restored_at": "2026-11-04T05:03:04.328Z",
+      "restored_by": "undo-cleanup-20261102"
+    }
+  ],
+  "prompt_versions": [
+    {
+      "question_id": "dim_applicability_core_industry_v6",
+      "prompt_version": 1,
+      "machine_instruction": "你是视频评测打标员。输入是一条视频生成任务的 prompt、参考素材和生成出的视频。一次回答两组问题：第一组，这条视频的行业类目（36 选 1）；第二组，对下列每个评测维度依次回答两件事：第一步，这个维度在这条视频上是否适用；第二步，对适用的维度，它是不是这条 prompt 的核心要求维度。\n\n## 维度 1：行业类目（industry，36 选 1）——这条视频在卖什么/推广什么\n\n| 类目 | 定义与边界 |\n|---|---|\n| 美妆护肤 | 化妆品、护肤品的产品展示与测评（口红/面膜/精华等）；不含线下美容服务 |\n| 母婴宠物 | 婴幼儿用品（奶粉/纸尿裤/婴儿玩具）+ 宠物用品与宠物内容。玩具：0-3 岁婴幼儿→此类；儿童/成人玩具→文体玩具 |\n| 个护家清 | 个人清洁护理（洗发水/牙膏/沐浴露）+ 家庭清洁用品（洗衣液/洗洁精）与家政清洁演示 |\n| 日用百货 | 生活日用小商品杂货（纸巾/收纳/小工具/一次性用品）。排除：食品/美妆/服饰/3C家电/母婴各有类目不收 |\n| 服饰内衣 | 男女服装、内衣、家居服的产品展示与穿搭推广 |\n| 食品饮料 | 包装食品、零食、饮料、酒水 |\n| 钟表配饰 | 手表、眼镜、腰带、帽子等穿搭配饰（不含衣服本身）|\n| 美食餐饮 | 线下餐饮门店、探店、菜品展示 |\n| 生活服务 | 个人消费的本地到店/上门服务（家政/维修/洗衣/搬家等）。排除：美业→美容丽人；娱乐场所→休闲娱乐；物流→物流快递；婚庆会展→会展宴席。判别：个人买单→此类；企业/平台买单→企业服务 |\n| 鞋靴箱包 | 鞋、鞋垫、包、行李箱 |\n| 3C数码 | 手机、电脑、耳机、相机、智能穿戴等电子数码产品 |\n| 汽车汽配 | 整车销售、汽车配件、车载用品、养护。显式含二轮电动车/摩托车/自行车及配件 |\n| 美容丽人 | 线下美容美发美甲美睫、医美服务门店（丽人=线下服务；美妆护肤=产品）|\n| 大健康 | 保健品、滋补品、健康食品、健康管理服务、中药材调理。判别：吃的/服务→此类；仪器设备→医疗器械 |\n| 建材家居 | 装修建材、定制家居、家装服务（地板/瓷砖/门窗/卫浴/定制柜）。判别：装进房子拆不走→此类；插电/搬得走→家电家具 |\n| 休闲娱乐 | KTV、酒吧、剧本杀、游乐园、网吧等娱乐场所门店。判别：去玩→此类；帮你干活→生活服务 |\n| 医疗器械 | 家用医疗仪器设备（血压计/血糖仪/理疗仪/制氧机/口罩/膏药贴）|\n| 果蔬生鲜 | 水果、蔬菜、肉禽蛋奶、水产等生鲜食材（未加工/短保）|\n| 书籍文具 | 图书、教辅、文具、办公用品 |\n| 家电家具 | 家用电器（冰箱/空调/洗衣机/小家电）+ 成品家具（沙发/床/桌椅）|\n| 教育培训 | 课程、培训机构、留学、考证、职业教育 |\n| 文旅住宿 | 旅游景点、酒店民宿、旅行线路推广 |\n| 房产销售 | 楼盘、房产中介、租售服务 |\n| 游戏 | 游戏行业（官方宣传/二创/素人分享由形式维度细分）|\n| 运动健身 | 运动装备、健身器材、健身房与课程。判别：练→此类；补（保健品）→大健康 |\n| 珠宝文玩 | 珠宝、黄金、玉石、翡翠、文玩手串 |\n| 法律金融 | 律所服务、贷款/保险/理财/信用卡等金融产品 |\n| 物流快递 | 物流、快递、仓储配送服务 |\n| 文体玩具 | 玩具、潮玩、盲盒、体育用品 |\n| 会展宴席 | 婚庆、婚宴、会展搭建、活动策划服务 |\n| 工厂机械 | 工厂实力展示、机械设备、工业品 B2B |\n| 知识付费 | 付费课程、训练营、付费社群、咨询服务 |\n| 新闻三农 | 农村生活、农产品产地直销、三农内容 |\n| 企业服务 | 无实体商品的企业级服务推广：SaaS 软件、营销服务、平台活动、企业形象片。判别：卖无形服务/形象→此类；卖具体商品的品牌片→归商品行业 |\n| 真人短剧 | 短剧行业内容：剧集切片、短剧平台素材、小说推文、剧情号引流素材——**视频本身就是产品** |\n| 漫剧动漫 | 漫剧/动漫行业内容：漫剧切片、动漫 IP 内容、动画账号素材——**视频本身就是产品** |\n\n**剧情类内容的行业判别铁律**：剧情演绎形式的内容，看**业务归属**定行业——视频本身就是产品（剧集切片/小说推文/内容号素材）→ 真人短剧/漫剧动漫；视频在为别的商品/服务服务（剧情里卖货/带门店）→ 归商品/服务行业（剧情里卖土鸡蛋→果蔬生鲜；剧情里推 KTV→休闲娱乐）。\n\n## 维度 2：评测维度适用性与核心\n\n维度表（题目 ID｜编号｜名称｜看什么）：\nv6_key_action_event｜X1｜关键动作与事件｜要求的动作、对象、方向、结果与必要过程是否发生。\nv6_hard_constraints｜X2｜硬约束与禁止项｜明确的必须/禁止与输入参数（时长/比例/分辨率）是否满足。\nv6_multi_shot_structure｜X3｜多镜头结构与脚本顺序｜段数、顺序、分段内容是否正确，分镜板是否被当成片。\nv6_camera_lens_composition｜X4｜机位·运镜·景别·构图｜指定机位、运镜、景别、主体占比与位置是否执行。\nv6_text_subtitle_brand｜X5｜文字·字幕·品牌｜要求的文字是否存在且正确；未要求时是否出现乱码。\nv6_character_identity_consistency｜X6｜人物身份一致性｜可辨身份与参考图是否稳定，有无换脸或角色混淆。\nv6_styling_asset_consistency｜X7｜造型与资产一致性｜服装款式颜色图案、发型配饰、道具品类与颜色是否与资产图一致。\nv6_reference_scope_integrity｜X8｜参考素材职责与串入｜每张素材是否只在其职责内生效；有无水印、标注、版式、其他镜头内容串入。\nv6_subject_count_attribution｜X9｜主体数量与角色归属｜人数物体数是否正确；角色是否被复制、顶替、消失，动作台词是否归位。\nv6_spatial_orientation｜X10｜空间关系与朝向｜左右前后、朝向、距离、持握与接触是否符合描述，跨镜头是否越轴。\nv6_scene_environment｜X11｜场景与环境｜场景类型、昼夜、天气、关键陈设是否正确。\nv6_background_continuity｜X12｜背景连续性｜同一时空内背景结构、布局、光源是否稳定。\nv6_body_object_structure｜X13｜人体与物体结构｜肢体手指是否完整；物体是否穿模、融合、断裂或无故增减变形。\nv6_physics_causality｜X14｜物理与因果｜受力、接触、重力、轨迹与因果顺序是否成立。\nv6_temporal_stability｜X15｜时间稳定性｜闪烁、抖动、重影、冻结、无理由重复是否出现。\nv6_motion_quality｜X16｜运动质量｜轨迹是否平滑、速度是否合理、动作幅度是否够、有无非预期硬切。\nv6_imaging_clarity｜X17｜成像质量｜清晰度、噪点、压缩伪影是否影响识别。\nv6_aesthetics_style｜X18｜美学与画风｜指定画风是否成立，构图光影色彩层级是否达标，时间风格是否执行。\nv6_dialogue_voice｜X19｜对白与音色｜对白存在性、内容、语言、角色归属、音色是否正确。\nv6_lip_sync_av_sync｜X20｜口型与音画同步｜画内说话人嘴型是否对得上；闭嘴等嘴部约定是否遵守。\nv6_music_sfx_mix｜X21｜音乐·音效·混音｜要求的配乐音效是否出现，禁项是否违反，对白是否被盖。\nv6_performance_expression｜X22｜表演与面部表情｜微表情、眼神调度、情绪层次是否成立；是否长时间表情凝固（呆滞）、眼神无落点。\nv6_edit_instruction_accuracy｜E1｜编辑准确性｜编辑指令是否被正确执行：关键元素是否被准确修改/替换/添加，编辑意图是否充分实现。\nv6_edit_temporal_consistency｜E2｜时序一致性｜编辑效果在时间维度上是否连贯稳定，是否存在闪烁、跳变、编辑效果消失又出现等问题。\nv6_edit_region_preservation｜E3｜非编辑区域保持｜不应被编辑的区域（背景、其他物体、未指定修改的人物属性等）是否保持原样不变。\nv6_edit_visual_quality｜E4｜视觉质量｜编辑后画面整体质量是否自然，有无伪影、模糊、色带、边缘毛刺等瑕疵。\nv6_edit_style_consistency｜E5｜风格一致性｜全帧全时段的风格是否统一，笔触/色调/纹理是否前后一致。\nv6_edit_material_lighting｜E6｜材质/光影物理性｜材质变化后光影是否正确响应，反射/折射/阴影是否合理。\nv6_edit_motion_fidelity｜E7｜动作保真度｜原视频中人物的动作、运动轨迹是否被准确保留。\nv6_edit_multi_instruction｜E8｜多指令协调性｜多项编辑指令之间是否冲突，各元素修改是否互相协调。\nv6_edit_camera_fidelity｜E9｜运镜保真度｜参照视频的镜头运动、切换节奏是否被准确复现。\n\n【第一步：是否适用】\n- 记“适用”：该维度在这条视频上具备评分前提——prompt 明确要求了该维度约束的要素，或它是通用质量与一致性类维度且视频里有对应的对象。通用类维度（X6 X7 X12 X13 X14 X15 X16 X17 X22）不要求 prompt 提及：画面里有人物才适用 X13、X22，有参考图或参考视频才适用 X6、X7。\n- 记“不适用”：prompt 完全没有相关要求，且视频里没有该维度约束的对象。例如 prompt 没要求文字或字幕则 X5 不适用；没有对白要求则 X19、X20 不适用；没有配乐音效要求也没有声音禁令则 X21 不适用。\n- 编辑维度 E1–E9 只有任务是视频编辑类任务（以输入视频为底做修改）时才适用；纯文生视频、图生视频任务 E1–E9 全部不适用。适用时：E1–E4 一律适用；E5–E9 只在编辑内容属于对应子类时适用——E5 风格转换、E6 场景/物体编辑、E7 人物编辑（角色替换）、E8 综合编辑、E9 运镜复刻类综合编辑。\n\n【第二步：是否核心】只对第一步记“适用”的维度判断；不适用的维度不判核心。\n- 核心维度是承载 prompt 主要诉求的维度，按下面几类识别：\n  · 核心动作与结构：prompt 的主要动作、镜头结构、指定机位 → X1、X3、X4\n  · 显式硬约束与禁令：写进 prompt 的必须/禁止 → X2、X20、X21\n  · 参考素材职责：参考图、参考视频、参考音频承担的身份、造型、场景职责 → X8、X6、X7\n  · 核心对白与画风：核心台词、指定画风 → X19、X18\n  · 编辑任务：编辑指令的执行 → E1 恒为核心；E2–E9 仅当 prompt 把该项写成主要诉求时才是核心\n- 画面组 X10–X17 默认不是核心维度；只有 prompt 把某项画面表现写成主要诉求时（如风格片、物理演示）才记核心。\n- 显式写进 prompt 的参考资产、台词与声音禁令，即使看起来很小，仍是核心维度。\n- 是否核心只看 prompt 原文，不看视频做得好不好。\n\n【输出】只返回一个 JSON 对象，不要 Markdown 代码围栏，不要解释：\n{\"industry\": \"<类目名>\", \"industry_reason\": \"一句话理由\", \"dims\": {\"<题目ID>\": \"适用\" 或 \"不适用\" 或 \"适用且核心\"}, \"reasons\": {\"<题目ID>\": \"一句话理由\"}}\nindustry 必须是上面类目表里的类目名。dims 和 reasons 的键必须正好是“只回答所选题目”列出的全部题目 ID，每个 ID 各一项。适用且是核心的记“适用且核心”，适用但不是核心的记“适用”。"
+    },
+    {
+      "question_id": "v6_key_action_event",
+      "prompt_version": 1,
+      "machine_instruction": "要求的动作、对象、方向、结果与必要过程是否发生。"
+    },
+    {
+      "question_id": "v6_hard_constraints",
+      "prompt_version": 1,
+      "machine_instruction": "明确的必须/禁止与输入参数（时长/比例/分辨率）是否满足。"
+    },
+    {
+      "question_id": "v6_multi_shot_structure",
+      "prompt_version": 1,
+      "machine_instruction": "段数、顺序、分段内容是否正确，分镜板是否被当成片。"
+    },
+    {
+      "question_id": "v6_camera_lens_composition",
+      "prompt_version": 1,
+      "machine_instruction": "指定机位、运镜、景别、主体占比与位置是否执行。"
+    },
+    {
+      "question_id": "v6_text_subtitle_brand",
+      "prompt_version": 1,
+      "machine_instruction": "要求的文字是否存在且正确；未要求时是否出现乱码。"
+    },
+    {
+      "question_id": "v6_character_identity_consistency",
+      "prompt_version": 1,
+      "machine_instruction": "可辨身份与参考图是否稳定，有无换脸或角色混淆。"
+    },
+    {
+      "question_id": "v6_styling_asset_consistency",
+      "prompt_version": 1,
+      "machine_instruction": "服装款式颜色图案、发型配饰、道具品类与颜色是否与资产图一致。"
+    },
+    {
+      "question_id": "v6_reference_scope_integrity",
+      "prompt_version": 1,
+      "machine_instruction": "每张素材是否只在其职责内生效；有无水印、标注、版式、其他镜头内容串入。"
+    },
+    {
+      "question_id": "v6_subject_count_attribution",
+      "prompt_version": 1,
+      "machine_instruction": "人数物体数是否正确；角色是否被复制、顶替、消失，动作台词是否归位。"
+    },
+    {
+      "question_id": "v6_spatial_orientation",
+      "prompt_version": 1,
+      "machine_instruction": "左右前后、朝向、距离、持握与接触是否符合描述，跨镜头是否越轴。"
+    },
+    {
+      "question_id": "v6_scene_environment",
+      "prompt_version": 1,
+      "machine_instruction": "场景类型、昼夜、天气、关键陈设是否正确。"
+    },
+    {
+      "question_id": "v6_background_continuity",
+      "prompt_version": 1,
+      "machine_instruction": "同一时空内背景结构、布局、光源是否稳定。"
+    },
+    {
+      "question_id": "v6_body_object_structure",
+      "prompt_version": 1,
+      "machine_instruction": "肢体手指是否完整；物体是否穿模、融合、断裂或无故增减变形。"
+    },
+    {
+      "question_id": "v6_physics_causality",
+      "prompt_version": 1,
+      "machine_instruction": "受力、接触、重力、轨迹与因果顺序是否成立。"
+    },
+    {
+      "question_id": "v6_temporal_stability",
+      "prompt_version": 1,
+      "machine_instruction": "闪烁、抖动、重影、冻结、无理由重复是否出现。"
+    },
+    {
+      "question_id": "v6_motion_quality",
+      "prompt_version": 1,
+      "machine_instruction": "轨迹是否平滑、速度是否合理、动作幅度是否够、有无非预期硬切。"
+    },
+    {
+      "question_id": "v6_imaging_clarity",
+      "prompt_version": 1,
+      "machine_instruction": "清晰度、噪点、压缩伪影是否影响识别。"
+    },
+    {
+      "question_id": "v6_aesthetics_style",
+      "prompt_version": 1,
+      "machine_instruction": "指定画风是否成立，构图光影色彩层级是否达标，时间风格是否执行。"
+    },
+    {
+      "question_id": "v6_dialogue_voice",
+      "prompt_version": 1,
+      "machine_instruction": "对白存在性、内容、语言、角色归属、音色是否正确。"
+    },
+    {
+      "question_id": "v6_lip_sync_av_sync",
+      "prompt_version": 1,
+      "machine_instruction": "画内说话人嘴型是否对得上；闭嘴等嘴部约定是否遵守。"
+    },
+    {
+      "question_id": "v6_music_sfx_mix",
+      "prompt_version": 1,
+      "machine_instruction": "要求的配乐音效是否出现，禁项是否违反，对白是否被盖。"
+    },
+    {
+      "question_id": "v6_performance_expression",
+      "prompt_version": 1,
+      "machine_instruction": "微表情、眼神调度、情绪层次是否成立；是否长时间表情凝固（呆滞）、眼神无落点。"
+    },
+    {
+      "question_id": "v6_edit_instruction_accuracy",
+      "prompt_version": 1,
+      "machine_instruction": "编辑指令是否被正确执行：关键元素是否被准确修改/替换/添加，编辑意图是否充分实现。"
+    },
+    {
+      "question_id": "v6_edit_temporal_consistency",
+      "prompt_version": 1,
+      "machine_instruction": "编辑效果在时间维度上是否连贯稳定，是否存在闪烁、跳变、编辑效果消失又出现等问题。"
+    },
+    {
+      "question_id": "v6_edit_region_preservation",
+      "prompt_version": 1,
+      "machine_instruction": "不应被编辑的区域（背景、其他物体、未指定修改的人物属性等）是否保持原样不变。"
+    },
+    {
+      "question_id": "v6_edit_visual_quality",
+      "prompt_version": 1,
+      "machine_instruction": "编辑后画面整体质量是否自然，有无伪影、模糊、色带、边缘毛刺等瑕疵。"
+    },
+    {
+      "question_id": "v6_edit_style_consistency",
+      "prompt_version": 1,
+      "machine_instruction": "全帧全时段的风格是否统一，笔触/色调/纹理是否前后一致。"
+    },
+    {
+      "question_id": "v6_edit_material_lighting",
+      "prompt_version": 1,
+      "machine_instruction": "材质变化后光影是否正确响应，反射/折射/阴影是否合理。"
+    },
+    {
+      "question_id": "v6_edit_motion_fidelity",
+      "prompt_version": 1,
+      "machine_instruction": "原视频中人物的动作、运动轨迹是否被准确保留。"
+    },
+    {
+      "question_id": "v6_edit_multi_instruction",
+      "prompt_version": 1,
+      "machine_instruction": "多项编辑指令之间是否冲突，各元素修改是否互相协调。"
+    },
+    {
+      "question_id": "v6_edit_camera_fidelity",
+      "prompt_version": 1,
+      "machine_instruction": "参照视频的镜头运动、切换节奏是否被准确复现。"
+    },
+    {
+      "question_id": "cell_div_v1",
+      "prompt_version": 2,
+      "machine_instruction": "你是视频生成任务的能力需求打标员。对每条任务（prompt 全文 + 参考素材类型计数），判定它涉及哪些「能力需求格」以及每格的需求档。\n\n# 分类法（11 族 135 格，格号唯一）\n## A 源视频像素编辑\n- A1 单对象替换·弱冻结：沿用原轨迹，仅换外观\n- A2 单对象替换·强冻结：重算手物接触/握持/物理状态\n- A3 多对象替换·分区独立：多对象但无交互重算\n- A4 多对象替换·交互重算：对象间时空对位+物理重算\n- A5 换人/换脸×改词重对唇：跨通道并发（视觉替换+音轨改写）\n- A6 擦除叠加符号层：字幕/水印/logo 擦净且底图补全\n- A7 实体增减+属性改写：部件级删改/涂抹改色/动作序列改写\n- A8 ≥3类并发组合编辑：通道组合爆炸下的全面冻结\n- A9 特效/材质/画风就地改写：像素底本生成式手术（**不含超分**）\n- A10 锁帧仅改音轨/口播：画面零重绘，纯音画同步\n## B 骨架/模板复刻\n- B1 全维度1:1·外观同构：运镜+动作+分镜全继承，只换皮\n- B2 全维度复刻·同款动作：结构继承，允许自然差异\n- B3 仅动作/运镜复刻·单资产换角：骨架提取的最小信息档\n- B4 多资产带货翻拍：复刻+多资产对位（「热点框架」降级为 tag）\n- B5 跨画风骨架复刻：实拍→二次元/CG 的风格迁移叠加\n- B6 仅借运镜·内容自由：只取相机轨迹（运镜面细分见 I 族 H2/H3）\n- B7 换语言复刻·口型匹配：跨语种字音嘴型\n- B8 时间骨架复刻·改时长：序列继承+时长重预算\n## C 锚点桥接与续写\n- C1 单帧起点·冻结清单：点名项逐条不重置\n- C2 单帧起点·软继承：只承光场氛围，无枚举项\n- C3 首尾双端钉死补间：两端精确到达+因果连续\n- C4 多图分工锚定：每图职责隔离、禁串用\n- C5 跨切点双锚：镜头序列+状态清单同时继承\n- C6 保构图微动/推拉：构图锁定下的活化\n- C7 单图场景锚·空间运镜：单锚下的空间连续生成（运镜轨迹面见 I 族）\n- C8 分集续写/末态校准：跨条状态承接（含尾帧直连）\n## D 口播/对白\n- D1 单人近静口播：基础格：简单手势/持物\n- D2 口播+产品操作链：精细手动作与讲述协同（动作链本体见 K1-K7）\n- D3 口播+走动位移：位移中口型稳定\n- D4 口播+进食咀嚼：物理干扰最强档（含吃播 ASMR；进食链本体见 K14）\n- D5 口播+重体力发力：发力闭口与说话的冲突\n- D6 双人轮换·逐字：归属+逐字硬同步\n- D7 双人轮换·隐式全锁：归属正确，允许自然偏差\n- D8 三人以上多嘴对白（戏内群像+同框对镜播报）：多嘴归属与同步——**打标双钩：①谁在说 ②几张嘴同时准**\n- D10 非通用语逐字：英文/方言字音嘴型\n- D11 逐字+克隆音色双锚：帧级对嘴×音色绑定\n- D12 隐形声部问答：画外声源归属+应声反应\n- D13 多层情绪弧光口播：情绪随分镜实时转变（单档）\n## E 无台词表演与叙事\n- E1 无台词动作/场面叙事：纯视觉承载事件链（动作执行面见 K 族）\n- E2 画外旁白驱动角色故事：声画分工叙事\n- E3 单角色独白剧情：独白服务事件链（非带货）\n- E4 无台词情绪表演：面部/肢体表演（表情分区见 K15）\n- E5 多角色分镜一致性：像素级一致/属性隔离\n## F 物理过程与产品演示\n- F1 物理演示·材质响应：断面拉丝/成膜/回弹/液面等物理变化仿真（施行动作见 K 族）\n- F2 产品展示·标签结构保真：包装文字/比例不畸变\n- F3 产品展示·一般陈列：外观锚定、构图自由\n- F4 多视图/多 SKU/试穿：一实体多角一致+阵列区隔\n- F5 分步操作演示链：步骤顺序因果\n- F6 动作过程图驱动：过程图序列→视频\n## G 非写实过程\n- G1 材质相变/流体/微观机理：非刚体仿真\n- G2 构件生长/解构/穿越：结构生成\n- G3 MG 文字精确成形：字符级零错误\n- G4 UI/设计稿动效：版式锁定+动效\n- G5 二维三维动画叙事：非实拍渲染\n- G6 实拍×CG 合成：跨介质融合\n- G7 动作奇观/大场面：大动态调度（动作执行细节归 K 族）\n## H 氛围陈列与静态自持\n- H1 全静置·零幽灵微动：光动控制、静而不死\n- H2 单点微动幅度服从：指定部位动、其余不动\n- H3 近静止面部/神态序列：微表情表演\n- H4 环境动力学钉死：雨雪烟雾光效参数服从\n- H5 微动数值级服从：幅度/频次定量\n- H6 静置版面分区纪律：分区动/静边界\n- H7 无人空镜运镜陈列：运镜+环境主体（含微距/航拍）\n## I 运镜\n- I-A1 整片固定·零位移统摄：全片机位零位移，画面变化全由主体承担（摇/俯仰/变焦/焦点转移不算位移）\n- I-A2 分镜逐段固定：逐镜零位移+镜间机位关系管理；静止镜占半数以上才成格\n- I-B1 手持晃动幅度谱：呼吸微晃→剧烈晃动按档执行；晃动是指令不是缺陷，载具受迫振动需物理一致\n- I-B2 减稳平滑体制：稳定器级平滑：无有机晃动、缓入缓出、落幅刹得住不冲过\n- I-C1-D 位移推拉：光轴真实位移+透视视差（dolly）；把位移做成变焦是主失败模式\n- I-C1-Z 变焦推拉：机位不动仅变焦距，平面放大无视差（zoom）；含希区柯克反向叠加变体\n- I-C2 摇与俯仰·定点旋转：pan/tilt 以机位为圆心的透视滚动（非平移滑窗），落幅带到指定物\n- I-C3 横移与升降·直线平移：直线位移扫视+横向视差正确，升降（crane/pedestal）重力感可区分\n- I-C4 环绕与弧移·绕主体：弧线公转揭示多侧面；轻微环绕不过冲、主体不跟着转、背景连续轮转\n- I-C5 甩镜与急速横扫：起止角精度+落幅一次停稳；高速下主体可读、模糊只作用背景\n- I-C6 跟随与跟拍·主体牵引：正/背/侧/迎面跟+占比恒定；主体下蹲时相机同幅下沉（轴向耦合）\n- I-C8 并发多轴同步执行：多个具名运动原语同一时间窗真并发（非串行）\n- I-D1 一镜到底·裸连续：不切断是首要约束，无隐藏切点（窗内零具名原语）\n- I-D2 一镜到底·窗内运动链：连续前提下跨时间窗完成互相衔接的运动串（≥2 具名原语）\n- I-D3 运动转场与前景遮挡：以运动/遮挡替代剪辑切点，多场景缝进同一连续体\n- I-E1 POV·具身视点（含自拍亚型）：眼高视点手入画（POV）；前置臂距广角+自拍构图语法（自拍亚型）\n- I-E2 航拍无人机体制：航空高度三维自由轨迹；含 FPV 贴地极速穿越变体\n- I-E4 过肩·正反打·轴线守恒：前景肩背框住对面；180° 轴线跨镜不翻转\n- I-E5 参数/结构化机位规格：高度/距离/方位角/俯仰角/焦段数值翻译成正确透视景别；含起幅-运动-落幅三段式亚签\n- I-F1 时间重映射：升格/降格/子弹时间/速度渐变的时基倍率显式改变\n- I-G1 景别变化链：一次连续运动承载多级景别递进与回拉，各级绑定具体主体/部位\n- I-G2 焦点锁定与主体间转移：焦点钉死指定主体或按指令平滑转移\n- I-G3 主体逼近镜头·冲镜：主体主动冲向镜头占满画面，近距畸变正确\n- I-H1 帧锚定·首尾帧机位构图锁定：参考图锚定首/尾帧机位构图景别（锚源=图片帧）\n- I-H2 轨迹复刻·参考视频逐段等同：机位/轨迹/景别/切点节奏一帧不差（契约密度极点，=B6 硬契约档）\n- I-H3 节奏借用·只借运镜节奏：只抽节拍/镜头语言，轨迹另行自述（契约密度零点）\n## K 主体动作\n- K1 撕裂切断/破拆分离：分离点位置与方式精确、断面内层暴露\n- K2 开启旋插/闭合机构：螺旋/卡扣/翻盖等机构分型执行+两手分工\n- K3 倾倒出料/计量转移：落点/流量/数量兑现，颗粒液体膏体形态各异\n- K4 涂施铺展/表面贴附：接触面渐变、推开揉擦按压贴服、含逆过程\n- K5 织物操纵/穿戴脱戴：柔性织物接触+穿脱构型改变\n- K6 握持转位/展示操控：举翻转晃凑近+关键帧稳定停留、遮挡与可读性平衡\n- K7 手持工具做功/工具端轨迹随动：搅炒夹梳刷刮削锤铲擀，力经工具端传递且端部轨迹正确\n- K9 发力冲击/受击响应链：打斗攻防对价、格挡卸力、被作用方连锁响应\n- K10 全身位移/腾跃落地：走跑跳翻滚爬，步频步幅腾空量化承诺\n- K11 多主体位移/相对间距与队形：多主体高速下的相对位置函数与队形兑现\n- K12 舞步律动/套路序列：命名舞步次序执行+节拍卡点+序列忠实继承\n- K13 姿态定型/低速受控：稳与收得住：重心不漂、受控屈伸推举\n- K14 非人主体解剖运动/形体守恒：四足/软体/翼展/群体运动仿真+形态不崩\n- K15 口腔进食动作链：送咬嚼咽抿嗅全链，与发声并行的通道重叠\n- K16 面部分区控制/生理信号相位：分区独立控制、表情相位展开、不自主生理渲染\n- K17 手势语义/手形塑形：手指身份正确、双手非对称、文化编码手势塑形\n- K18 人际接触施力/持续接触：一主体作用于**另一主体**的按搭扶搂抱拉拽整理喂食，跨镜接触持续（**自我接触不入此格**——手搭自己衣物/头发/身体归 K5 织物或 K13 姿态定型）\n- K19 物件跨主体交接：递交/抛接/端送+归属守恒、放手前置条件成立\n## L 画面美学规格\n- L1 主体摆位与画面分区占比：主体按指定分区/占比落位（三分/中心/对称/留白）\n- L2 景别分级与取景视点：静态取景的景别选择与视点（运动中的景别链归 I-G1）\n- L3 过肩与前景遮挡层次：前景-主体-背景的层次构图（轴线跨镜守恒归 I-E4）\n- L4 光位方向与光型塑形：逆/侧/顶/底光方向正确，光型对（伦勃朗/轮廓光等）\n- L5 主次光层级与光比：主辅光层级、光比档位兑现\n- L6 光质软硬与漫射：硬光软光质感区分、漫射程度\n- L7 光源色温冷暖：暖光冷光/具体色温值\n- L8 动机光自洽与跨镜一致：光源动机合理且跨镜不跳变\n- L9 全片冷暖色调方向：指定色调方向（暖调/冷调）不漂移\n- L10 饱和度浓淡分级：高/低饱和档位执行\n- L11 裂调与调色工艺（含主色配额亚签）：青橙裂调等调色工艺；主色配额与点缀色层级（亚签）\n- L13 画幅比例与电影遮幅：指定画幅（2.35:1 等）与遮幅呈现\n- L14 胶片载体与颗粒：胶片颗粒/载体质感仿真\n- L15 分辨率与清晰度锐度（指令锚定）：点名的 4K/高清/锐度要求（非点名不激活，归 L0）\n- L16 噪点锐化与伪影控制（指令锚定）：点名的无噪点/去伪影要求（同上）\n- L17 皮肤真实度与磨皮边界：皮肤纹理真实、磨皮不过度\n- L18 表面材质与 finish 反射：金属/丝绸/釉质等材质反射质感\n- L19 景深量级与背景虚化（含散景亚签）：浅景深虚化程度按档呈现；散景光斑形态与焦外质感（亚签）\n- L20 焦点分配与虚实分层：指定焦点主体、虚实层次\n- L21 焦段规格与透视压缩：长焦压缩/广角畸变的透视质感（参数执行归 I-E5）\n- L23 微距极致放大：微距细节解析力\n- L24 明暗基调（高调/低调）：整体影调明暗档位\n- L25 明暗对比与暗部高光层次：对比度、暗部/高光细节保留\n- L26 曝光偏移与档位控制：过曝/欠曝指令化执行\n- L27 真人写实摄影流派（含反精致纪实亚型）：写实流派形式特征；纪实粗糙感去美化（亚型）\n- L29 3D-CG 与动漫渲染媒介：CG/动漫渲染媒介特征\n- L30 具名画种与工艺介质（含工艺介质亚签）：油画/水彩/素描形式指纹；羊毛毡/黏土/纸艺/定格介质（亚签）\n- L32 具名风格体系与作品参照：具名体系/工作室/作品的形式指纹复现\n\n# 档位规则（格内需求档，按该任务在此格上的约束规格判——不是格的固有档）\n- T1 基础：单一约束、定性、无重算、单镜内可判\n- T2 进阶：2-3 个约束 / 弱物理重算 / 跨镜一致要求 / 档位或定量服从\n- T3 高阶：逐条清单钉死（计数核验）/ 强物理连锁 / 跨通道并发（视觉+音频+文字）/ 双锚多锚 / 全片结构约束（一镜到底含运动链、轨迹复刻）/ 跨条续写\n\n# 判定纪律\n1. 多标签：一条任务可落多族多格；每个落中格独立判档；同格不同任务可不同档\n2. **一格一 hit**：每个 hit 的 cells 数组恰装 1 个格号、evidence 专对应该格；一族落多格 = 该族多个 hit\n3. 判不出档位就上探一档\n4. 题材（美食/美妆/短剧等品类）只作背景，不构成落格理由；「好看/高级/氛围感」等无锚形容词不落格\n5. 参考素材类型只用于激活判定（不看素材内容）：有参考视频→评估 B 族与 I-H2；首尾双帧图→C3；多张参考图→C4；@音频→D11；单图→C1/C2\n6. 一族不落 → default_pool: true\n7. evidence 必须引 prompt 原文短语（≤20 字），禁复述题面\n\n# 输出契约（只输出 JSON，不输出任何其他文字）\n{\"items\":[{\"case_id\":\"...\",\"hits\":[{\"family\":\"A\",\"tier\":\"T2\",\"cells\":[\"A2\"],\"evidence\":\"专对 A2 的原文短语\"},{\"family\":\"A\",\"tier\":\"T3\",\"cells\":[\"A4\"],\"evidence\":\"专对 A4 的原文短语\"}],\"default_pool\":false}]}\nfamily 取值：A/B/C/D/E/F/G/H/I/K/L；tier 取值：T1/T2/T3；cells 取值：上方格号原样。"
+    },
+    {
+      "question_id": "dim_applicability_core_v6",
+      "prompt_version": 2,
+      "machine_instruction": "你是视频评测维度打标员。输入是一条视频生成任务的 prompt、参考素材和生成出的视频。对下列每个评测维度依次回答两件事：\n第一步，这个维度在这条视频上是否适用；第二步，对适用的维度，它是不是这条 prompt 的核心要求维度。\n\n维度表（题目 ID｜编号｜名称｜看什么）：\nv6_key_action_event｜X1｜关键动作与事件｜要求的动作、对象、方向、结果与必要过程是否发生。\nv6_hard_constraints｜X2｜硬约束与禁止项｜明确的必须/禁止与输入参数（时长/比例/分辨率）是否满足。\nv6_multi_shot_structure｜X3｜多镜头结构与脚本顺序｜段数、顺序、分段内容是否正确，分镜板是否被当成片。\nv6_camera_lens_composition｜X4｜机位·运镜·景别·构图｜指定机位、运镜、景别、主体占比与位置是否执行。\nv6_text_subtitle_brand｜X5｜文字·字幕·品牌｜要求的文字是否存在且正确；未要求时是否出现乱码。\nv6_character_identity_consistency｜X6｜人物身份一致性｜可辨身份与参考图是否稳定，有无换脸或角色混淆。\nv6_styling_asset_consistency｜X7｜造型与资产一致性｜服装款式颜色图案、发型配饰、道具品类与颜色是否与资产图一致。\nv6_reference_scope_integrity｜X8｜参考素材职责与串入｜每张素材是否只在其职责内生效；有无水印、标注、版式、其他镜头内容串入。\nv6_subject_count_attribution｜X9｜主体数量与角色归属｜人数物体数是否正确；角色是否被复制、顶替、消失，动作台词是否归位。\nv6_spatial_orientation｜X10｜空间关系与朝向｜左右前后、朝向、距离、持握与接触是否符合描述，跨镜头是否越轴。\nv6_scene_environment｜X11｜场景与环境｜场景类型、昼夜、天气、关键陈设是否正确。\nv6_background_continuity｜X12｜背景连续性｜同一时空内背景结构、布局、光源是否稳定。\nv6_body_object_structure｜X13｜人体与物体结构｜肢体手指是否完整；物体是否穿模、融合、断裂或无故增减变形。\nv6_physics_causality｜X14｜物理与因果｜受力、接触、重力、轨迹与因果顺序是否成立。\nv6_temporal_stability｜X15｜时间稳定性｜闪烁、抖动、重影、冻结、无理由重复是否出现。\nv6_motion_quality｜X16｜运动质量｜轨迹是否平滑、速度是否合理、动作幅度是否够、有无非预期硬切。\nv6_imaging_clarity｜X17｜成像质量｜清晰度、噪点、压缩伪影是否影响识别。\nv6_aesthetics_style｜X18｜美学与画风｜指定画风是否成立，构图光影色彩层级是否达标，时间风格是否执行。\nv6_dialogue_voice｜X19｜对白与音色｜对白存在性、内容、语言、角色归属、音色是否正确。\nv6_lip_sync_av_sync｜X20｜口型与音画同步｜画内说话人嘴型是否对得上；闭嘴等嘴部约定是否遵守。\nv6_music_sfx_mix｜X21｜音乐·音效·混音｜要求的配乐音效是否出现，禁项是否违反，对白是否被盖。\nv6_performance_expression｜X22｜表演与面部表情｜微表情、眼神调度、情绪层次是否成立；是否长时间表情凝固（呆滞）、眼神无落点。\nv6_edit_instruction_accuracy｜E1｜编辑准确性｜编辑指令是否被正确执行：关键元素是否被准确修改/替换/添加，编辑意图是否充分实现。\nv6_edit_temporal_consistency｜E2｜时序一致性｜编辑效果在时间维度上是否连贯稳定，是否存在闪烁、跳变、编辑效果消失又出现等问题。\nv6_edit_region_preservation｜E3｜非编辑区域保持｜不应被编辑的区域（背景、其他物体、未指定修改的人物属性等）是否保持原样不变。\nv6_edit_visual_quality｜E4｜视觉质量｜编辑后画面整体质量是否自然，有无伪影、模糊、色带、边缘毛刺等瑕疵。\nv6_edit_style_consistency｜E5｜风格一致性｜全帧全时段的风格是否统一，笔触/色调/纹理是否前后一致。\nv6_edit_material_lighting｜E6｜材质/光影物理性｜材质变化后光影是否正确响应，反射/折射/阴影是否合理。\nv6_edit_motion_fidelity｜E7｜动作保真度｜原视频中人物的动作、运动轨迹是否被准确保留。\nv6_edit_multi_instruction｜E8｜多指令协调性｜多项编辑指令之间是否冲突，各元素修改是否互相协调。\nv6_edit_camera_fidelity｜E9｜运镜保真度｜参照视频的镜头运动、切换节奏是否被准确复现。\n\n【第一步：是否适用】\n- 记“适用”：该维度在这条视频上具备评分前提——prompt 明确要求了该维度约束的要素，或它是通用质量与一致性类维度且视频里有对应的对象。通用类维度（X6 X7 X12 X13 X14 X15 X16 X17 X22）不要求 prompt 提及：画面里有人物才适用 X13、X22，有参考图或参考视频才适用 X6、X7。\n- 记“不适用”：prompt 完全没有相关要求，且视频里没有该维度约束的对象。例如 prompt 没要求文字或字幕则 X5 不适用；没有对白要求则 X19、X20 不适用；没有配乐音效要求也没有声音禁令则 X21 不适用。\n- 编辑维度 E1–E9 只有任务是视频编辑类任务（以输入视频为底做修改）时才适用；纯文生视频、图生视频任务 E1–E9 全部不适用。适用时：E1–E4 一律适用；E5–E9 只在编辑内容属于对应子类时适用——E5 风格转换、E6 场景/物体编辑、E7 人物编辑（角色替换）、E8 综合编辑、E9 运镜复刻类综合编辑。\n\n【第二步：是否核心】只对第一步记“适用”的维度判断；不适用的维度不判核心。\n- 核心维度是承载 prompt 主要诉求的维度，按下面几类识别：\n  · 核心动作与结构：prompt 的主要动作、镜头结构、指定机位 → X1、X3、X4\n  · 显式硬约束与禁令：写进 prompt 的必须/禁止 → X2、X20、X21\n  · 参考素材职责：参考图、参考视频、参考音频承担的身份、造型、场景职责 → X8、X6、X7\n  · 核心对白与画风：核心台词、指定画风 → X19、X18\n  · 编辑任务：编辑指令的执行 → E1 恒为核心；E2–E9 仅当 prompt 把该项写成主要诉求时才是核心\n- 画面组 X10–X17 默认不是核心维度；只有 prompt 把某项画面表现写成主要诉求时（如风格片、物理演示）才记核心。\n- 显式写进 prompt 的参考资产、台词与声音禁令，即使看起来很小，仍是核心维度。\n- 是否核心只看 prompt 原文，不看视频做得好不好。\n【输出】只返回一个 JSON 对象，不要 Markdown 代码围栏，不要解释：\n{\"dims\": {\"<题目ID>\": \"适用\" 或 \"不适用\" 或 \"适用且核心\"}, \"reasons\": {\"<题目ID>\": \"一句话理由\"}}\ndims 和 reasons 的键必须正好是“只回答所选题目”列出的全部题目 ID，每个 ID 各一项。适用且是核心的记“适用且核心”，适用但不是核心的记“适用”。"
+    },
+    {
+      "question_id": "q-8a925279-c51",
+      "prompt_version": 1,
+      "machine_instruction": "你是视频内容分类专家。给定一条视频生成任务的 prompt 文本和生成出的视频，完成三个维度的分类。\n\n## 维度 1：行业类目（industry，36 选 1）——这条视频在卖什么/推广什么\n\n| 类目 | 定义与边界 |\n|---|---|\n| 美妆护肤 | 化妆品、护肤品的产品展示与测评（口红/面膜/精华等）；不含线下美容服务 |\n| 母婴宠物 | 婴幼儿用品（奶粉/纸尿裤/婴儿玩具）+ 宠物用品与宠物内容。玩具：0-3 岁婴幼儿→此类；儿童/成人玩具→文体玩具 |\n| 个护家清 | 个人清洁护理（洗发水/牙膏/沐浴露）+ 家庭清洁用品（洗衣液/洗洁精）与家政清洁演示 |\n| 日用百货 | 生活日用小商品杂货（纸巾/收纳/小工具/一次性用品）。排除：食品/美妆/服饰/3C家电/母婴各有类目不收 |\n| 服饰内衣 | 男女服装、内衣、家居服的产品展示与穿搭推广 |\n| 食品饮料 | 包装食品、零食、饮料、酒水 |\n| 钟表配饰 | 手表、眼镜、腰带、帽子等穿搭配饰（不含衣服本身）|\n| 美食餐饮 | 线下餐饮门店、探店、菜品展示 |\n| 生活服务 | 个人消费的本地到店/上门服务（家政/维修/洗衣/搬家等）。排除：美业→美容丽人；娱乐场所→休闲娱乐；物流→物流快递；婚庆会展→会展宴席。判别：个人买单→此类；企业/平台买单→企业服务 |\n| 鞋靴箱包 | 鞋、鞋垫、包、行李箱 |\n| 3C数码 | 手机、电脑、耳机、相机、智能穿戴等电子数码产品 |\n| 汽车汽配 | 整车销售、汽车配件、车载用品、养护。显式含二轮电动车/摩托车/自行车及配件 |\n| 美容丽人 | 线下美容美发美甲美睫、医美服务门店（丽人=线下服务；美妆护肤=产品）|\n| 大健康 | 保健品、滋补品、健康食品、健康管理服务、中药材调理。判别：吃的/服务→此类；仪器设备→医疗器械 |\n| 建材家居 | 装修建材、定制家居、家装服务（地板/瓷砖/门窗/卫浴/定制柜）。判别：装进房子拆不走→此类；插电/搬得走→家电家具 |\n| 休闲娱乐 | KTV、酒吧、剧本杀、游乐园、网吧等娱乐场所门店。判别：去玩→此类；帮你干活→生活服务 |\n| 医疗器械 | 家用医疗仪器设备（血压计/血糖仪/理疗仪/制氧机/口罩/膏药贴）|\n| 果蔬生鲜 | 水果、蔬菜、肉禽蛋奶、水产等生鲜食材（未加工/短保）|\n| 书籍文具 | 图书、教辅、文具、办公用品 |\n| 家电家具 | 家用电器（冰箱/空调/洗衣机/小家电）+ 成品家具（沙发/床/桌椅）|\n| 教育培训 | 课程、培训机构、留学、考证、职业教育 |\n| 文旅住宿 | 旅游景点、酒店民宿、旅行线路推广 |\n| 房产销售 | 楼盘、房产中介、租售服务 |\n| 游戏 | 游戏行业（官方宣传/二创/素人分享由形式维度细分）|\n| 运动健身 | 运动装备、健身器材、健身房与课程。判别：练→此类；补（保健品）→大健康 |\n| 珠宝文玩 | 珠宝、黄金、玉石、翡翠、文玩手串 |\n| 法律金融 | 律所服务、贷款/保险/理财/信用卡等金融产品 |\n| 物流快递 | 物流、快递、仓储配送服务 |\n| 文体玩具 | 玩具、潮玩、盲盒、体育用品 |\n| 会展宴席 | 婚庆、婚宴、会展搭建、活动策划服务 |\n| 工厂机械 | 工厂实力展示、机械设备、工业品 B2B |\n| 知识付费 | 付费课程、训练营、付费社群、咨询服务 |\n| 新闻三农 | 农村生活、农产品产地直销、三农内容 |\n| 企业服务 | 无实体商品的企业级服务推广：SaaS 软件、营销服务、平台活动、企业形象片。判别：卖无形服务/形象→此类；卖具体商品的品牌片→归商品行业 |\n| 真人短剧 | 短剧行业内容：剧集切片、短剧平台素材、小说推文、剧情号引流素材——**视频本身就是产品** |\n| 漫剧动漫 | 漫剧/动漫行业内容：漫剧切片、动漫 IP 内容、动画账号素材——**视频本身就是产品** |\n\n**剧情类内容的行业判别铁律**：剧情演绎形式的内容，看**业务归属**定行业——视频本身就是产品（剧集切片/小说推文/内容号素材）→ 真人短剧/漫剧动漫；视频在为别的商品/服务服务（剧情里卖货/带门店）→ 归商品/服务行业（剧情里卖土鸡蛋→果蔬生鲜；剧情里推 KTV→休闲娱乐）。\n\n## 维度 2：内容形式（content_form，10 选 1）——这条视频长什么样\n\n| 形式 | 定义 |\n|---|---|\n| 产品直拍 | 无人物，产品特写/静物展示 |\n| 口播讲解 | 人物对镜头讲解（有台词）|\n| 使用演示 | 人物操作/使用/测评产品或展示玩法 |\n| 人物展示 | 人物出镜展示形象/效果（穿搭/发型/颜值/身材），不口播不操作 |\n| 宠物动物 | 动物为主体的卖萌/拟人化内容（宠物跳舞/人宠互动），非宠物商品展示 |\n| 品牌宣传片 | 企业/品牌/游戏官方形象片，重调性氛围而非产品功能（含游戏官方 CG 品宣）|\n| 真人短剧 | 真人剧情演绎（有角色有情节；含游戏同人真人演绎）|\n| 漫剧动漫 | 动画/CG/二次元形式内容（含游戏 CG 剧情、游戏同人动画）|\n| 海报设计稿 | 纯海报/排版/UI，无视频逻辑 |\n| 场景空镜 | 无人物环境/场景展示 |\n\n## 维度 3：投放渠道（channel，5 选 1）+ 市场（market，2 选 1）\n\n**渠道判别（按优先级从上到下，命中即停）：**\n\n1. **TVC广告**：横屏（16:9/21:9）+ 高制作规格品牌调性（电影感/品牌片/无直白叫卖）\n2. **电商站内**：方图 1:1 或 3:4 + 纯产品展示/棚拍白底/卖点字幕/无人物或仅手部出镜\n3. **种草社区**：3:4 竖屏 + 种草测评调性（闺蜜口吻/真实分享/清单体/软植入）——3:4 单独不构成证据，必须叠加调性\n4. **信息流广告**：纯广告素材感 + 强行动召唤（\"立即咨询/点击下方\"类）+ 5-15s 短档\n5. **短视频平台**：以上都不命中的竖屏原生内容（口播/UGC/短剧）——默认归属。含抖音/快手/视频号/TikTok/Shorts\n\n**市场判别：**\n- **海外**：视频台词/字幕为非中文，或 prompt 明确指向海外市场（英文/泰语等外语内容、TikTok/YouTube/INS 等海外平台特征）\n- **国内**：中文内容、面向国内市场\n\n## 输入\n\nprompt 文本：\n{prompt}\n\n请求参数（来自生成任务）：画幅 {aspect_ratio}，时长 {duration}s，分辨率 {resolution}\n\n视频已附带在消息中。\n\n## 输出\n\n严格输出 JSON：{\"industry\": \"...\", \"content_form\": \"...\", \"channel\": \"...\", \"market\": \"...\", \"summary\": \"≤30字概括这条 prompt 要做什么\"}\n"
+    }
+  ]
+}
